@@ -1,0 +1,47 @@
+.lego-figures-kontener {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin: 1em auto;
+    width: 80%;
+
+    .gombok-kontener {
+        display: flex;
+        flex-direction: row;
+        gap: 2em;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    button {
+        padding: 5px;
+    }
+}
+
+.figures-kontener {
+    display: grid;
+    gap: 2em;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.lego-figure-kontener {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+
+    h3 {
+        height: 50px;
+    }
+
+    .kep-kontener {
+        height: 300px;
+
+        img {
+            height: 100%;
+        }
+    }
+}
