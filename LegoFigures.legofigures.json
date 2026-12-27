@@ -1,0 +1,114 @@
+[{
+  "_id": {
+    "$oid": "6b0940605fb9a8c86ce2bf65"
+  },
+  "magyarNev": "Newt Scamander - Sötétnarancs mellény",
+  "angolNev": "Newt Scamander - Dark Orange Vest",
+  "ar": 7990,
+  "magyarMegjegyzes": "Utolsó darabok!",
+  "angolMegjegyzes": "Last pieces!",
+  "penznem": "forint",
+  "kep": "newt-scamander.jpg",
+  "createdAt": {
+    "$date": "2026-11-27T08:33:36.616Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-27T09:02:01.001Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0940be5fb9a8c86ce2bf66"
+  },
+  "magyarNev": "Lucius Malfoy",
+  "angolNev": "Lucius Malfoy",
+  "ar": 9990,
+  "magyarMegjegyzes": "Elfogyott!",
+  "angolMegjegyzes": "Sold out!",
+  "penznem": "forint",
+  "kep": "lucius-malfoy.jpg",
+  "createdAt": {
+    "$date": "2026-11-27T08:35:10.902Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-27T08:35:10.902Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0941335fb9a8c86ce2bf67"
+  },
+  "magyarNev": "Albus Dumbledore - Sötétbordó köpeny, Fehér haj, Nyomtatott kezek",
+  "angolNev": "Albus Dumbledore - Dark maroon cape, White hair, Printed hands",
+  "ar": 12390,
+  "magyarMegjegyzes": "Még 10 darab raktáron!",
+  "angolMegjegyzes": "10 more in stock!",
+  "penznem": "forint",
+  "kep": "albus-dumbledore.jpg",
+  "createdAt": {
+    "$date": "2026-11-27T08:37:07.843Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-27T08:37:07.843Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0941955fb9a8c86ce2bf68"
+  },
+  "magyarNev": "Hermione Granger",
+  "angolNev": "Hermione Granger",
+  "ar": 21510,
+  "magyarMegjegyzes": "Még 20 darab raktáron!",
+  "angolMegjegyzes": "20 more in stock!",
+  "penznem": "forint",
+  "kep": "hermione-granger.jpg",
+  "createdAt": {
+    "$date": "2026-11-27T08:38:45.030Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-27T08:38:45.030Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0944da5fb9a8c86ce2bf69"
+  },
+  "magyarNev": "Cornelius Caramel",
+  "angolNev": "Cornelius Caramel",
+  "ar": 26950,
+  "magyarMegjegyzes": "Utolsó darabok!",
+  "angolMegjegyzes": "Last pieces!",
+  "penznem": "forint",
+  "kep": "cornelius-caramel.jpg",
+  "createdAt": {
+    "$date": "2026-11-27T08:52:42.040Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-27T08:52:42.040Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b09452c5fb9a8c86ce2bf6a"
+  },
+  "magyarNev": "Molly Weasley",
+  "angolNev": "Molly Weasley",
+  "ar": 7990,
+  "magyarMegjegyzes": "Elfogyott!",
+  "angolMegjegyzes": "Sold out!",
+  "penznem": "forint",
+  "kep": "molly-weasley.jpg",
+  "createdAt": {
+    "$date": "2026-11-27T08:54:04.183Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-27T08:54:04.183Z"
+  },
+  "__v": 0
+}]
