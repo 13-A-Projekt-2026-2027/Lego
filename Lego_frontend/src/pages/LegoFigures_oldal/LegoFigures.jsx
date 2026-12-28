@@ -75,13 +75,15 @@ const LegoFigures = () => {
             {nyelv === 'magyar' ? (
                 <>
                     <h1>Lego Figurák</h1>
-                    <div className="gombok-kontener">
-                        {penznem === 'forint' ? (
-                            <button onClick={() => atvalt('forint')}>Ár euróban</button>
-                        ) : (
-                            <button onClick={() => atvalt('euro')}>Ár forintban</button>
-                        )}
-                        <button onClick={() => nyelvValt('magyar')}>Angol</button>
+                    <div className="szurok-kontener">
+                        <div className="gombok-kontener">
+                            {penznem === 'forint' ? (
+                                <button onClick={() => atvalt('forint')}>Ár euróban</button>
+                            ) : (
+                                <button onClick={() => atvalt('euro')}>Ár forintban</button>
+                            )}
+                            <button onClick={() => nyelvValt('magyar')}>Angol</button>
+                        </div>
                         <input
                             type="number"
                             id="nagyobb"
@@ -115,13 +117,15 @@ const LegoFigures = () => {
             ) : (
                 <>
                     <h1>Lego Figures</h1>
-                    <div className="gombok-kontener">
-                        {penznem === 'forint' ? (
-                            <button onClick={() => atvalt('forint')}>Price in euro</button>
-                        ) : (
-                            <button onClick={() => atvalt('euro')}>Price in forint</button>
-                        )}
-                        <button onClick={() => nyelvValt('angol')}>Hungarian</button>
+                    <div className="szurok-kontener">
+                        <div className="gombok-kontener">
+                            {penznem === 'forint' ? (
+                                <button onClick={() => atvalt('forint')}>Price in euro</button>
+                            ) : (
+                                <button onClick={() => atvalt('euro')}>Price in forint</button>
+                            )}
+                            <button onClick={() => nyelvValt('angol')}>Hungarian</button>
+                        </div>
                     </div>
 
                     <div className="figures-kontener">

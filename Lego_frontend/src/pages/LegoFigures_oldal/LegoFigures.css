@@ -6,10 +6,16 @@
     margin: 1em auto;
     width: 80%;
 
-    .gombok-kontener {
+    .szurok-kontener {
         display: flex;
         flex-direction: row;
         gap: 2em;
+
+        .gombok-kontener {
+            display: flex;
+            flex-direction: row;
+            gap: 2em;
+        }
     }
 
     h1 {
@@ -42,6 +48,38 @@
 
         img {
             height: 100%;
+        }
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .lego-figures-kontener {
+        .figures-kontener {
+            grid-template-columns: repeat(2, 1fr);
+
+            h3 {
+                height: 4em;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .lego-figures-kontener {
+        .szurok-kontener {
+            flex-direction: column;
+
+            .gombok-kontener {
+                justify-content: center;
+            }
+
+            input[type='number'] {
+                font-size: 1.5em;
+            }
+        }
+
+        .figures-kontener {
+            grid-template-columns: repeat(1, 1fr);
         }
     }
 }
